@@ -180,6 +180,21 @@ Passe visuelle « ombre + flou » : surfaces flottantes et premium par ombres mu
 
 ---
 
+## 10. DÉPLOIEMENT & API — 19 août 2026
+
+| Projet | GitHub | Visibilité | Déploiement | URL publique | Notes |
+|---|---|---|---|---|---|
+| Digitalia (09) | akpataregis48-code/digitalia | PUBLIC | ✅ GitHub Pages (workflow CI, secrets Supabase via GitHub Secrets, `base=/digitalia/` + routeur adapté) | https://akpataregis48-code.github.io/digitalia/ | Landing/boutiques/storefront opérationnels (vérifié 200, h1 FR, 0 erreur console) ; dashboard nécessite le compte Supabase |
+| Hub | akpataregis48-code/digital-owa-project-hub | PUBLIC | ✅ GitHub Pages (workflow CI, `basename` react-router) | https://akpataregis48-code.github.io/digital-owa-project-hub/ | 200, 7 cartes, badge DEPLOYED + bouton « Déployé », LOCAL PREVIEW conservé |
+| IgnisNovaBase (03) | akpataregis48-code/ignisnovabase | PRIVÉ (fait le 19/08) | ⛔ NEEDS DEPLOYMENT BACKEND/DB (Postgres local) | — | API lecture seule ajoutée : `GET /api/db`, `/api/db/:id/tables`, `/api/db/:id/:table?limit&offset&sortBy&sortDir` — testée (app_db + novabase_workspace) |
+| IgnisNovaBase v2 (04) | akpataregis48-code/ignisnovabase-v2 | PRIVÉ (fait le 19/08) | ⛔ NEEDS DEPLOYMENT BACKEND/DB (Postgres local) | — | Synchronisé (traductions FR) |
+| Digitly (05) | — (aucun dépôt) | — | ⛔ NEEDS DEPLOYMENT HOSTING (mock data, Vercel adapté) | — | Lien mort corrigé ; pas de dépôt pour ne pas faire de « faux hébergement » |
+| PixelVault (06) | — (aucun dépôt) | — | ⛔ NEEDS DEPLOYMENT BACKEND/DB (Postgres local saas_platform_v2) | — | Schéma 18 tables restauré ; pas de dépôt pour ne pas faire de « faux hébergement » |
+
+Règles appliquées : aucun secret commité (`.env`/`.env.local` ignorés et vérifiés avant push), aucun force push (rebase propre sur Digitalia), historique conservé, tokens uniquement via keyring gh + GitHub Secrets (jamais en clair).
+
+---
+
 ## Synthèse des erreurs visuelles/UX détectées (tous sites)
 
 | # | Site | Problème | Gravité | État |
