@@ -134,29 +134,29 @@ const Index = () => {
                   {running ? (
                     <Button asChild size="sm">
                       <a href={p.localUrl} target="_blank" rel="noreferrer">
-                        <Play className="h-4 w-4" /> Open preview
+                        <Play className="h-4 w-4" /> LOCAL PREVIEW
                       </a>
                     </Button>
                   ) : (
-                    <Button size="sm" variant="outline" disabled title="Serveur non lancé">
-                      <Play className="h-4 w-4" /> Open preview
+                    <Button size="sm" variant="outline" disabled title="Serveur local non lancé">
+                      <Play className="h-4 w-4" /> LOCAL PREVIEW
                     </Button>
                   )}
                   {p.githubUrl ? (
                     <Button asChild size="sm" variant="secondary">
                       <a href={p.githubUrl} target="_blank" rel="noreferrer">
-                        <Github className="h-4 w-4" /> GitHub
+                        <Github className="h-4 w-4" /> GITHUB
                       </a>
                     </Button>
                   ) : (
                     <Button size="sm" variant="ghost" disabled title="Pas encore de dépôt GitHub">
-                      <Github className="h-4 w-4" /> GitHub
+                      <Github className="h-4 w-4" /> GITHUB
                     </Button>
                   )}
                   {p.deployedUrl && (
                     <Button asChild size="sm" variant="secondary">
                       <a href={p.deployedUrl} target="_blank" rel="noreferrer">
-                        <ExternalLink className="h-4 w-4" /> Déployé
+                        <ExternalLink className="h-4 w-4" /> OPEN PUBLIC SITE
                       </a>
                     </Button>
                   )}
