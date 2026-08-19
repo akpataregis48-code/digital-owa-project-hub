@@ -153,6 +153,13 @@ const Index = () => {
                       <Github className="h-4 w-4" /> GitHub
                     </Button>
                   )}
+                  {p.deployedUrl && (
+                    <Button asChild size="sm" variant="secondary">
+                      <a href={p.deployedUrl} target="_blank" rel="noreferrer">
+                        <ExternalLink className="h-4 w-4" /> Déployé
+                      </a>
+                    </Button>
+                  )}
                   {running && (
                     <Button asChild size="sm" variant="ghost">
                       <a href={p.localUrl} target="_blank" rel="noreferrer">
