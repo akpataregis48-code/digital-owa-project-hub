@@ -68,7 +68,7 @@ const Index = () => {
             const running = p.isServerRunning && p.localUrl;
             const status = p.runtimeStatus;
             return (
-              <Card key={p.id} className="flex flex-col">
+              <Card key={p.id} className="flex flex-col transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
                 <CardHeader className="pb-2">
                   <div className="flex items-start justify-between gap-2">
                     <CardTitle className="text-lg">{p.name}</CardTitle>
