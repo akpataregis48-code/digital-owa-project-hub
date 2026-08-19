@@ -1,13 +1,13 @@
 import { ProjectAuditItem } from "@/types/projectHub";
 
-const AUDIT_DATE = "2026-08-19T12:00:00Z";
+const AUDIT_DATE = "2026-08-19T15:05:00Z";
 
 export const INITIAL_PROJECTS: ProjectAuditItem[] = [
   {
     id: "proj-digitalia",
     name: "Digitalia",
     slug: "digitalia",
-    tagline: "Sell digital products, beautifully — plateforme e-commerce complète (Vite + React + Supabase)",
+    tagline: "Sell digital products, beautifully — e-commerce (Vite + React) : Supabase Cloud (public) + PostgreSQL/PostgREST local (dev)",
     category: "E-Commerce",
     sourceState: "ZIP_LOCAL_GITHUB",
     zipPath: "~/Téléchargements/project-bolt-sb1-njfl5zsm(2).zip",
@@ -30,9 +30,9 @@ export const INITIAL_PROJECTS: ProjectAuditItem[] = [
     envProtected: true,
     lastAudited: AUDIT_DATE,
     routes: ["/", "/stores", "/signin", "/signup", "/store/:slug", "/store/:slug/product/:productSlug", "/store/:slug/cart", "/store/:slug/checkout", "/dashboard", "/dashboard/products", "/dashboard/orders", "/dashboard/customers", "/dashboard/coupons", "/dashboard/marketing", "/dashboard/analytics", "/dashboard/settings", "/dashboard/builder", "/dashboard/ai-studio", "/onboarding"],
-    description: "Boutiques digitales avec storefront custom (blocs), checkout sécurisé, panier, coupons, analytics, AI Mock Studio et Store Builder visuel. Restauré depuis ZIP, signature Bolt supprimée, secrets hors Git. Déployé sur GitHub Pages (landing, boutiques, storefront) — le dashboard nécessite le compte Supabase. Traductions FR complètes, contraste corrigé, passe design ombre + flou.",
+    description: "Boutiques digitales avec storefront custom (blocs), checkout sécurisé, panier, coupons, analytics, AI Mock Studio et Store Builder visuel. Restauré depuis ZIP, signature Bolt supprimée, secrets hors Git. Déployé sur GitHub Pages — PUBLIC = GitHub Pages (Supabase Cloud, fallback conservé). LOCAL (développement) = PostgreSQL digitalia_local + PostgREST 127.0.0.1:3100, bascule via .env.local (VITE_DB_MODE). Auth Supabase Cloud partagée. Traductions FR complètes, contraste corrigé, passe design ombre + flou, bascule PostgreSQL local + corrections TS.",
     previewImage: "",
-    tags: ["React", "Vite", "TypeScript", "Tailwind", "Supabase", "Lucide"],
+    tags: ["React", "Vite", "TypeScript", "Tailwind", "Supabase", "PostgreSQL", "PostgREST", "Lucide"],
     issuesFoundCount: 2,
     issuesResolvedCount: 2,
     fileStructure: {
